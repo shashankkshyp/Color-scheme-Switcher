@@ -1,0 +1,60 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+span{
+    display: block;
+}
+.canva{
+    padding: 50px;
+    width: 100%;
+    text-align: center;
+}
+.button{
+    height: 100px;
+    width: 100px;
+    border-radius: 4px;
+    display: inline-block;
+    border: solid black 2px;
+    cursor: pointer;
+    transition: transform 0.2 ease;
+}
+button:hover{
+    transform: scale(1.1);
+}
+#salmon{
+    background-color: salmon;
+}
+#white{
+    background-color: #fff;
+}
+#blue{
+    background-color: blue;
+}
+#yellow{
+    background-color: yellow;
+}
+#green{
+    background-color: green;
+}
+nav{
+    height: 50px;
+    width: auto;
+    text-align: center;
+    padding: 10px;
+    background-color: gray;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    background-color: #BBDCE5;
+}
+nav a{
+    border: black solid 2px;
+    padding: 10px;
+    text-decoration: none;
+    color: black;
+    background-color: #ECEEDF;
+    text-decoration: underline;
+}
